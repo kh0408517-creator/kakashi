@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 900" width="360" height="900" role="img" aria-label="Decorative snake">
+  <defs>
+    <linearGradient id="bodyGrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#16a96a" />
+      <stop offset="100%" stop-color="#0b5f40" />
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#bodyGrad)" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <path d="M320 60
+             c -140 0 -140 140 -280 140
+             c 140 0 140 140 280 140
+             c -140 0 -140 140 -280 140
+             c 140 0 140 140 280 140" />
+  </g>
+  <g>
+    <!-- Head -->
+    <circle cx="320" cy="60" r="30" fill="#1cc37a" />
+    <!-- Eye -->
+    <circle cx="332" cy="54" r="4" fill="#053b28" />
+    <!-- Tongue -->
+    <path d="M340 70 l 24 10 l -24 10" fill="none" stroke="#ff5f57" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
+

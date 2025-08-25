@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Snake & Apple</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="page">
+        <header class="topbar">
+            <h1>Snake & Apple</h1>
+            <div class="scoreboard">
+                <div>Score: <span id="score">0</span></div>
+                <div>Best: <span id="best">0</span></div>
+            </div>
+        </header>
+
+        <main class="content">
+            <section class="game-panel">
+                <canvas id="game-canvas" width="600" height="480" aria-label="Snake game" role="img"></canvas>
+                <div class="hint">Use Arrow Keys or WASD to move. Press R to restart.</div>
+            </section>
+            <aside class="sidebar">
+                <h2>Top 10 High Scores</h2>
+                <ol id="highscores" class="highscores"></ol>
+            </aside>
+        </main>
+
+        <footer class="footer">
+            <span>Eat apples, grow longer, avoid walls and yourself.</span>
+        </footer>
+    </div>
+
+    <div id="game-over" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="game-over-title">
+        <div class="modal-card">
+            <h3 id="game-over-title">Game Over</h3>
+            <p>Your score: <strong id="final-score">0</strong></p>
+            <form id="save-score-form">
+                <label for="player-name">Name</label>
+                <input id="player-name" name="player-name" type="text" maxlength="20" placeholder="Player" autocomplete="name">
+                <div class="modal-actions">
+                    <button type="submit" class="primary">Save Score & Play Again</button>
+                    <button type="button" id="play-again" class="secondary">Play Again</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="./game.js" defer></script>
+    <noscript>This game requires JavaScript.</noscript>
+    
+    <!-- Decorative background snake is in assets/snake.svg and applied via CSS -->
+</body>
+</html>
+
